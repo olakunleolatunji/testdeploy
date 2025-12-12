@@ -1,0 +1,15 @@
+[CSV Files] 
+    |
+    v
+[seed.py] ----> [MongoDB (Initial Load)]
+    |
+    v
+[simulate_live_data.py] --(Every 5s)--> [MongoDB (New Rows)]
+                                            ^
+                                            |
+[forecast_model.py] --(Reads History)-------+
+         |
+         +--(Writes Predictions)--> [MongoDB (Forecasts)]
+                                            |
+                                            v
+[Frontend (React)] <--(JSON)--> [backend/main.py (API)] <--(Query)-- [MongoDB]

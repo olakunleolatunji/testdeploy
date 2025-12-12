@@ -1,0 +1,47 @@
+# --- Python & Backend ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual Environment (Crucial to ignore)
+venv/
+env/
+.venv/
+
+# Environment Variables (Security)
+.env
+.env.local
+
+# --- Frontend (Node/React) ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/coverage/
+npm-debug.log
+yarn-error.log
+package-lock.json # Optional: Some teams commit this, others don't. Usually safe to commit.
+
+# --- Data Science & Jupyter ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Project Specific ---
+# We generally WANT to commit your data/*.csv files so the seed script works, 
+# but if you generate temp files, ignore them here:
+*.tmp
+temp/

@@ -1,0 +1,42 @@
+urban-farming-optimizer/
+│
+├── 📜 README.md                 # (PM) The project landing page.
+├── 📜 .gitignore                # (Backend) Crucial for a clean repo.
+├── 📜 requirements.txt          # (Shared) List all Python libs here (fastapi, pandas, pymongo).
+│
+├── 📂 docs/                     # (PM) Lecturers love this folder.
+│   ├── User_Manual.pdf          # For the "Deliverables" requirement.
+│   └── Project_Report.pdf       # Your final write-up.
+│
+├── 📂 data/                     # (Shared)
+│   ├── GreenhouseClimate.csv
+│   ├── Resources.csv
+│   └── Weather.csv
+│
+├── 📂 data_science/             # (DS)
+│   ├── 📂 notebooks/            # Keep your messy experiments here.
+│   │   └── analysis.ipynb
+│   └── forecast_model.py        # The clean script backend will run.
+│
+├── 📂 backend/                  # (Backend)
+│   ├── main.py                  # The API endpoints (Routes).
+│   ├── database.py              # The MongoDB connection logic.
+│   ├── models.py                # Data validation (Pydantic) - shows effort.
+│   └── seed.py                  # The script to load CSVs into DB.
+│
+└── 📂 frontend/                 # (Frontend - Vite + React + TypeScript)
+    ├── 📜 index.html            # The root HTML file.
+    ├── 📜 package-lock.json     # Dependency lock for reproducible builds.
+    ├── 📜 package.json          # Project metadata and dependencies.
+    ├── 📜 README.md             # Frontend-specific notes.
+    ├── 📜 vite.config.ts        # Vite configuration file.
+    ├── 📂 node_modules/         # Auto-generated dependencies.
+    └── 📂 src/
+        ├── 📜 api.ts            # Backend API interface.
+        ├── 📜 App.tsx           # Main app component.
+        ├── 📜 Attributions.md   # Licensing and credits.
+        ├── 📜 index.css         # Global styles.
+        ├── 📜 main.tsx          # Entry point for React.
+        ├── 📂 components/       # Reusable UI elements.
+        ├── 📂 guidelines/       # Design or coding standards.
+        └── 📂 styles/           # CSS modules or theme files.
